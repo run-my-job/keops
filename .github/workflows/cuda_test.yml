@@ -1,12 +1,11 @@
 # Launch test on a cuda machine
 name: Cuda test
 
-on:
-  push
+on: push
 
 jobs:
   test:
-    runs-on: self-hosted
+    runs-on: puzl-ubuntu-latest
     steps:
       - name: Clone Repository
         uses: actions/checkout@v2
